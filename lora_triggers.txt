@@ -1,0 +1,83 @@
+sora-kasugano-s1-illustriousxl-lora-nochekaiser.safetensors="基础人物提示词
+sora kasugano, kasugano sora, ahoge, black eyes, hair between eyes, hair ribbon, long hair, twintails, black ribbon, white hair, mature female, small breasts, anime screencap,
+连衣裙
+dress, long sleeves, white dress, long skirt,
+校服
+black pantyhose, grey ribbon, grey skirt, long sleeves, miniskirt, pantyhose, pleated skirt, sailor collar, school uniform, serafuku, skirt, white sailor collar, white serafuku,"
+
+dilanshengxue-waiNSFWIllustriousv12-v3-000008.safetensors="dilanshengxue"
+
+lisette7_11eyes_noob-000033.safetensors="基础外貌（character tags)
+lisette vertorre,very long hair,sidelocks,
+如果想还原竖瞳，请添加：slit pupils,
+黑
+lisette vertorre,slit pupils,very long hair,sidelocks,lolita hairband,black hairband,frilled collar,black collar,ribbon choker,purple ribbon,high-low dress,black dress,rope belt,purple rope,puffy long sleeves,wide sleeves,two-tone sleeves,single ankle cuff,barefoot,
+白
+lisette vertorre,very long hair,sidelocks,lolita hairband,white hairband,detached collar,white collar,layered dress,white dress,white corset,juliet sleeves,white sleeves,ribbon-trimmed sleeves, dress ribbon,white pantyhose,ankle bow,white footwear,
+IF
+lisette vertorre,very long hair,sidelocks,high collar,red bowtie,red capelet,long dress,beige dress,brown corset,waist bow,puffy short sleeves,brown trim,brown footwear,"
+
+lize4_11eyes_anima-000026.safetensors="基础外貌（character tags)
+lisette vertorre,very long hair,sidelocks,
+如果想还原竖瞳，请添加：slit pupils,
+黑
+lisette vertorre,slit pupils,very long hair,sidelocks,lolita hairband,black hairband,frilled collar,black collar,ribbon choker,purple ribbon,high-low dress,black dress,rope belt,purple rope,puffy long sleeves,wide sleeves,two-tone sleeves,single ankle cuff,barefoot,
+白
+lisette vertorre,very long hair,sidelocks,lolita hairband,white hairband,detached collar,white collar,layered dress,white dress,white corset,juliet sleeves,white sleeves,ribbon-trimmed sleeves, dress ribbon,white pantyhose,ankle bow,white footwear,
+IF
+lisette vertorre,very long hair,sidelocks,high collar,red bowtie,red capelet,long dress,beige dress,brown corset,waist bow,puffy short sleeves,brown trim,brown footwear,"
+
+Rinne_Bride_Millennium_War_Aigis__Sennen_Sensou_Aigis.safetensors="基础人物提示词
+rinne(bride)_aigis, 
+外貌
+black hair, long hair, blue eyes, metal hairband,
+身体
+curvy, pale skin, large breasts, sagging breasts,
+
+double bun,two side up, bun ribbon, detached collar, bare shoulders, white dress, frilled, lace, sleeveless, cleavage, dress rose, side slit, wrist cuffs, white hagoromo, wedding ring, white hagoromo, white shoes, high heels,
+婚纱
+bridal veil, hair rose, wedding dress, microdress, frilled, lace, white skirt, long skirt, showgirl skirt, skirt under dress, bare shoulders, sleeveless, cleavage, white gloves, elbow gloves, fingerless gloves, wedding ring, barefoot,
+
+bridal veil, hair rose, detached collar, jewelry necklace, wedding dress, layered dress, multicolored dress, dress roses, frilled, lace, bare shoulders, sleeveless, cleavage, white gloves, elbow gloves, fingerless gloves, wedding ring, purple hagoromo, ankle ribbon, white shoes, high heels,"
+
+Elyse_AW1_Ver_Millennium_War_Aigis__Sennen_Sensou_Aigis.safetensors="基础人物提示词
+Elyse_AW1,
+外貌
+pink hair, long hair, flipped bangs, wavy hair,hair flaps, ahoge,
+圣女衣服
+elyse_dress,sleeveless, cape, gloves,  collar, white garter belt set,  elyse_cap,red mary janes,
+内裤
+pink and white striped panties,"
+
+Sybilla_AW2a_Ver_Millennium_War_Aigis__Sennen_Sensou_Aigis-000007.safetensors="基础人物提示词
+sybilla_aw2a, 
+外貌
+white hair, twintails, hair ribbon,   aqua eyes,  rose hair ornament, blue rose, blue halo,
+衣服
+sybilla_aw2a_dress,  white dress, high-low dress, layered dress, straps dress, wide straps, frilled,  shirt under dress, skirt under dress,  purple shirt, popped collar, neck rose, long sleeves,  purple skirt, mini skirt, layered skirt, frilled skirt,  white gloves, gold bracelet,  alternate legwear, gold trim legwear,  two-tone shoes, high heels, gold trim shoes,
+A版紫色内衬
+sybilla_aw2a_dress,  white dress, high-low dress, layered dress, straps dress, wide straps, frilled,  short sleeves, frilled sleeves, bare shoulders, cleavage, collarbone,  white gloves,  gold bracelet,  white thighhighs, gold trim thighhighs, footless thighhighs,  barefoot, purple panties, side-tie panties, lace panties, lowleg panties,
+持剑
+holding greatsword,"
+
+Sybilla_AW1_Ver_Millennium_War_Aigis__Sennen_Sensou_Aigis.safetensors="基础人物提示词
+sybilla_aw1
+外貌
+white hair,light emerald eye,twintails,purple hair_ribbon, coronet,
+服装
+sybilla_aw1_dress,sleeveless dress, frilled skirt, high-low skirt,  lomg gloves,thigh socks,  hand armor, armored boots,"
+
+Nanaly_Millennium_War_Aigis__Sennen_Sensou_Aigis.safetensors="基础人物提示词
+nanaly_(aigis)
+外貌
+blonde hair, high ponytail, long hair,wing hair accessories, light red eye,
+服装
+white dancer lingerie,gold trim, collar, short sleeves, revealing clothes,navel exposed, white pelvic curtain,white fingerless gloves,"
+
+Nazuna_Raido_Kagura_Douchuuki.safetensors="基础人物提示词
+raido_nazuna
+外貌
+blonde hair, long hair, bangs, blue eye, hair ribbon, white and red ribbon,
+巫女服
+miko clothes, long sleeves, long hakama, hakama skirt,"
+
